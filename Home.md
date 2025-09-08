@@ -10,6 +10,8 @@ Here is my test.
 
 ## Heading 2 
 
+![alt](url)
+
 ### Heading 3 
 
 #### Heading 4 
